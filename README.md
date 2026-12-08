@@ -1,4 +1,4 @@
-# チーム開発 3Dアクション（グループ：CreativeAI）
+# CLOSED SPACE, CLOSED MIND（グループ：CreativeAI）
 
 「AIを用いて、プレイヤーの感情を動かす」をテーマにした3Dアクションゲーム。大学のプロジェクト学習で、グループ「CreativeAI」の4班・15人で開発しています。
 私はシステム班のリーダーとして、**戦闘システム全般**と、プレイヤーの焦りを検知してボスの攻め方を変える**焦り度検知システム**を担当しました。
@@ -90,13 +90,13 @@
   → [プレイヤーのアニメーション依頼書](./Docs/PlayerAnimationRequest.pdf) / [敵のアニメーション一覧](./Docs/EnemyAnimationList.pdf)
 - **集まる時間の使い方**：チームで集まるときは話し合いと相談に充て、実装は各自の時間で進めました。
 
-<details>
-<summary><b>生成AIの利用について</b></summary>
+## スクリプト
+こちらに置いてあります。
+[CLOSED SPACE, CLOSED MIND/Scripts](https://github.com/Shuto0577/Scripts/tree/main/CLOSED_SPACE_CLOSED_MIND)
 
+<summary><b>生成AIの利用について</b></summary>
 設計とレビューは自分が行い、実装はAIの補助を受けて開発しました。生成されたコードは必ず読み、意図とずれた箇所は自分で修正しています。
 
 | ツール | 用途 |
 | --- | --- |
 | Claude / Gemini | コーディング支援、デバッグ |
-
-</details>
